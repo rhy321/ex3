@@ -1,0 +1,7 @@
+git config --global user.name
+mkdir git-lab
+git remote add origin url
+git push -u origin main
+
+git checkout -b branch1
+git merge branch1 
